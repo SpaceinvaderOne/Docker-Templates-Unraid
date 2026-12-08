@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Plugin>
+  <Name>Sleep &amp; Wake Manager</Name>
+  <PluginURL>https://raw.githubusercontent.com/SpaceinvaderOne/unraid-sleep-wake-manager/main/unraid-plugin/sleep.wake.manager.plg</PluginURL>
+  <PluginAuthor>SpaceinvaderOne</PluginAuthor>
+  <Project>https://github.com/SpaceinvaderOne/unraid-sleep-wake-manager</Project>
+  <ReadMe>https://raw.githubusercontent.com/SpaceinvaderOne/unraid-sleep-wake-manager/main/README.md</ReadMe>
+  <Support>https://github.com/SpaceinvaderOne/unraid-sleep-wake-manager/issues</Support>
+  <Icon>https://raw.githubusercontent.com/SpaceinvaderOne/unraid-sleep-wake-manager/main/assets/icon.png</Icon>
+  <Category>Tools:Utilities</Category>
+  <MinVer>7.0.0</MinVer>
+  <License>GPL-2.0</License>
+  <ExtraSearchTerms>s3 sleep dynamix suspend standby hibernate wake wol wake-on-lan rtc power energy idle shutdown</ExtraSearchTerms>
+  <DonateLink>https://www.paypal.com/donate/?hosted_button_id=PRQ23Y8DHEF2C</DonateLink>
+  <DonateText>If this saved you some electricity</DonateText>
+  <Overview>
+Puts your Unraid server to sleep or shuts it down when nobody's using it, with scheduled wake alarms for when you need it again.
+
+It checks for disk activity, network traffic, open SMB files, SSH sessions and streaming through Plex, Emby or Jellyfin. Parity work blocks sleep, and you choose which other checks should hold the server awake.
+
+Paint windows onto a 24 hour strip and choose Sleep, Shut down or the default action for each one. Each window can have its own idle time and days. When a shutdown window follows a sleep window, the running daemon can wake the server one shutdown idle period early so its ordinary countdown can power it off as the window opens. Activity still holds it awake, and you can turn this wake off for each shutdown window.
+
+Set wake times or wake ahead of selected Unraid jobs, such as the mover or a scheduled parity check. Safety wake after adds an optional fallback alarm. It's off by default (0 hours). Set a number of hours to enable it; it applies after shutdown too. Separate wake times and task alarms still apply. RTC wake and wake-on-LAN depend on your motherboard and BIOS settings, so test waking your server before relying on an unattended schedule.
+
+The Status tab shows what's holding the server awake and whether its next action is sleep or shutdown. The Report tab goes day by day, showing when it slept and, when it didn't, what kept it awake. A readiness check helps you check S3 support, the wake alarm and wake-on-LAN settings.
+
+Before sleeping, the plugin can unload the NVIDIA driver and stop containers using the card, then restore them after waking. You can choose how it handles each VM and which containers restart after wake. It'll also run your own scripts before sleeping and after waking.
+
+This is a ground up replacement for Dynamix S3 Sleep, which is no longer maintained. It imports your old S3 sleep settings and offers to uninstall the old plugin for you.
+
+It continues the work of Ronald van den Berg, bonienl on the Unraid forums, who wrote Dynamix S3 Sleep and passed away in November 2025.
+  </Overview>
+</Plugin>
