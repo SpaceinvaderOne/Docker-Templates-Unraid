@@ -45,7 +45,6 @@ UI Language - Web interface language: English, Chinese, or Japanese.</Overview>
   <Category>AI: MediaApp:Music</Category>
   <WebUI>http://[IP]:[PORT:7860]/</WebUI>
   <TemplateURL/>
-  <Icon>https://acestep.io/favicon-256.ico</Icon>
   <ExtraParams>--gpus all --user root</ExtraParams>
   <PostArgs/>
   <CPUset/>
