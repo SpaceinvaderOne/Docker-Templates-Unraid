@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Plugin>
+  <Name>GUI Plus</Name>
+  <PluginURL>https://raw.githubusercontent.com/SpaceinvaderOne/unraid-gui-plus/main/unraid-plugin/gui.plus.plg</PluginURL>
+  <PluginAuthor>SpaceinvaderOne</PluginAuthor>
+  <Project>https://github.com/SpaceinvaderOne/unraid-gui-plus</Project>
+  <ReadMe>https://raw.githubusercontent.com/SpaceinvaderOne/unraid-gui-plus/main/README.md</ReadMe>
+  <Support>https://github.com/SpaceinvaderOne/unraid-gui-plus/issues</Support>
+  <Icon>https://raw.githubusercontent.com/SpaceinvaderOne/Docker-Templates-Unraid/master/spaceinvaderone/icons/gui-plus.png</Icon>
+  <Category>Tools:Utilities</Category>
+  <MinVer>7.4.0</MinVer>
+  <License>GPL-3.0</License>
+  <ExtraSearchTerms>gui plus guiplus webgui dashboard custom tabs menu banners shortcuts explore tags quick filters docker networks wireguard vpn share sizes storage mappings virtual machines</ExtraSearchTerms>
+  <Overview>
+Search and filter your Docker containers, VMs, shares and plugins directly in the Unraid web interface. Add shortcuts to the menu bar and use tags to group the things you use together.
+
+Open Explore to see which containers use a share, compare folder mappings or check how much space each share uses. Click a Docker network to see what’s connected to it and check its public IP address.
+
+If you’ve recreated your Docker image, GUI Plus can help you find missing networks and reconnect stopped containers.
+
+To get started, open Settings → GUI Plus and choose Enable recommended settings. You can also switch features on individually.
+  </Overview>
+  <Screenshot>https://raw.githubusercontent.com/SpaceinvaderOne/unraid-gui-plus/main/assets/screenshots/explore.png</Screenshot>
+  <Screenshot>https://raw.githubusercontent.com/SpaceinvaderOne/unraid-gui-plus/main/assets/screenshots/docker.png</Screenshot>
+  <Screenshot>https://raw.githubusercontent.com/SpaceinvaderOne/unraid-gui-plus/main/assets/screenshots/relationships.png</Screenshot>
+  <Screenshot>https://raw.githubusercontent.com/SpaceinvaderOne/unraid-gui-plus/main/assets/screenshots/mappings.png</Screenshot>
+  <Screenshot>https://raw.githubusercontent.com/SpaceinvaderOne/unraid-gui-plus/main/assets/screenshots/overview.png</Screenshot>
+</Plugin>
